@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>NASA 우주 대시보드</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🚀 NASA 우주 탐사 대시보드</h1>
+
+    <div class="tab-container">
+        <button class="tab-button active" onclick="openTab('asteroids')">☄️ 근접 소행성</button>
+        <button class="tab-button" onclick="openTab('apod')">🌌 오늘의 우주사진</button>
+    </div>
+
+    <div id="asteroids" class="tab-content active">
+        <div class="summary-box">
+            <p>오늘 지구 근처를 지나는 소행성: <span id="total-count">0</span>개</p>
+            <p>오늘의 최고 속도: <span id="max-velocity">0</span> km/h</p>
+        </div>
+        <div id="asteroid-list">
+            </div>
+    </div>
+
+    <div id="apod" class="tab-content">
+        <div id="apod-container" class="apod-card">
+            <h2 id="apod-title">이미지를 불러오는 중...</h2>
+            <p id="apod-date"></p>
+            <img id="apod-image" src="" alt="NASA APOD">
+            <p id="apod-explanation"></p>
+            <a id="apod-link" href="#" target="_blank" class="btn-hd">HD 원본 보기</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
